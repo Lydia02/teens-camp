@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>First Church Garki Abuja Teens Camp 2026 Registration</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="registration-card">
+        <img src="camp-logo.png" alt="FBCG Teens Camp Logo" class="form-image">
+ <h1>Teens Camp Registration <br><small>Theme: Greater Glory</small></h1>
+        <form id="regForm">
+            <!-- START HERE -->
+          <label for="firstname">First Name:</label>
+          <input type="text" id="firstname" name="firstname" required>
+
+          <label for="lastname">Last Name:</label>
+          <input type="text" id="lastname" name="lastname" required>
+
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="10" max="20" required>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+<!-- START HERE -->
+          <label for="gender">Gender:</label>
+          <select id="gender" name="gender" required>
+            <option value="">--Select--</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option>
+          </select>
+<!-- START HERE -->
+          <label for="church">Name of Church:</label>
+          <input type="text" id="church" name="church" required>
+
+          <label for="fee">Registration Fee (₦):</label>
+          <input type="number" id="fee" name="fee" value="5000" readonly>
+
+          <label for="address">Home Address:</label>
+          <input type="text" id="address" name="address" required>
+
+          <label for="parent">Parent/Guardian Name:</label>
+          <input type="text" id="parent" name="parent" required>
+
+          <label for="parentaddress">Parent/Guardian Address:</label>
+          <input type="text" id="parentaddress" name="parentaddress" required>
+
+          <label for="parentphone">Parent/Guardian Phone Number:</label>
+          <input type="tel" id="parentphone" name="parentphone" required>
+
+          <label>Will you be staying in camp for the one week?</label><br>
+          <input type="radio" id="stayyes" name="stay" value="yes" required>
+          <label for="stayyes" style="display:inline;">Yes</label>
+          <input type="radio" id="stayno" name="stay" value="no" required>
+          <label for="stayno" style="display:inline;">No</label>
+          <br>
+          <div id="reasonbox" style="display:none;">
+            <label for="reason">If No, state your reason:</label>
+            <input type="text" id="reason" name="reason">
+          </div>
+
+          <label>Vocational Skill Choice:</label>
+          <div class="radio-list">
+            <label><input type="radio" name="skill" value="Introduction to IT" required> Introduction to IT</label>
+            <label><input type="radio" name="skill" value="Shoe Making"> Shoe Making</label>
+            <label><input type="radio" name="skill" value="Video Editing"> Video Editing</label>
+            <label><input type="radio" name="skill" value="Content Creation"> Content Creation</label>
+            <label><input type="radio" name="skill" value="Photography"> Photography</label>
+            <label><input type="radio" name="skill" value="Voice Over"> Voice Over</label>
+          </div>
+          <div id="skill-error" class="error-message"></div>
+
+          <label>Sports Choice (Pick up to 2):</label>
+          <div class="checkbox-list" id="sports-list">
+            <label><input type="checkbox" name="sports" value="Football"> Football</label>
+            <label><input type="checkbox" name="sports" value="Volleyball"> Volleyball</label>
+            <label><input type="checkbox" name="sports" value="Basketball"> Basketball</label>
+            <label><input type="checkbox" name="sports" value="Board Games"> Board Games</label>
+          </div>
+          <div id="sports-error" class="error-message"></div>
+
+          <button type="submit">Register</button>
+        </form>
+        <div id="success-card" class="success-card" style="display:none;">
+     <img src="camp-logo.png" alt="FBCG Teens Camp Logo" class="form-image">
+ <h2>Registration Successful!</h2>
+          <p>Thank you, <span id="user-name"></span>! Get ready for Greater Glory!</p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

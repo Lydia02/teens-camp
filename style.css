@@ -1,0 +1,167 @@
+body {
+  background: linear-gradient(115deg, #e4eaff 0%, #fceaff 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.registration-card {
+  background: #fff;
+  border-radius: 26px;
+  box-shadow: 0 6px 32px #b7c3ea;
+  max-width: 480px;
+  width: 100%;
+  padding: 38px 30px 28px 30px;
+  text-align: center;
+  position: relative;
+  animation: fadeInCard 0.7s;
+}
+
+@keyframes fadeInCard {
+  from { transform: scale(0.97); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.form-image {
+  width: 90px;
+  margin-bottom: 14px;
+  margin-top: -16px;
+}
+
+h1 {
+  color: #512da8;
+  font-size: 2.3em;
+  margin-bottom: 12px;
+}
+h1 small {
+  display: block;
+  font-size: 0.45em;
+  color: #ae7ee6;
+  margin-top: 3px;
+  letter-spacing: 1px;
+}
+label {
+  display: block;
+  text-align: left;
+  color: #3a4064;
+  font-size: 1.05em;
+  margin-top: 15px;
+  margin-bottom: 4px;
+  letter-spacing: .1px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 11px 10px;
+  margin-bottom: 12px;
+  border: 1.2px solid #d0c5ef;
+  border-radius: 9px;
+  font-size: 1em;
+  background: #f7f5fd;
+  transition: border 0.2s;
+  font-family: inherit;
+  resize: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #7b36d1;
+  outline: none;
+}
+
+.radio-list, .checkbox-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  justify-content: flex-start;
+  margin: 8px 0 10px 0;
+}
+.radio-list label, .checkbox-list label {
+  font-size: 1.04em;
+  font-weight: 600;
+  color: #6641c2;
+  background: #ede6fd;
+  border-radius: 8px;
+  padding: 8px 18px;
+  margin: 0 0 6px 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  border: 1.3px solid #cab6ef;
+  box-shadow: 1px 2px 8px #efe6fa44;
+  transition: background .19s, color .19s;
+}
+.radio-list label:hover, .checkbox-list label:hover {
+  background: #f7d9ff;
+  color: #be32be;
+  border-color: #be32be;
+}
+
+.radio-list input[type="radio"],
+.checkbox-list input[type="checkbox"] {
+  margin-right: 7px;
+  accent-color: #7a36e3; /* Modern browsers only */
+}
+
+button[type="submit"] {
+  background: linear-gradient(90deg,#ae7ee6,#512da8 85%);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 1.18em;
+  margin-top: 17px;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px #e9dafb;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+button[type="submit"]:hover {
+  background: linear-gradient(90deg,#512da8,#ae7ee6 80%);
+}
+
+.success-card {
+  background: #eaffea;
+  border: 2.2px solid #93e59c;
+  border-radius: 18px;
+  box-shadow: 0 1px 8px #d1f4c4;
+  padding: 22px 10px 15px 10px;
+  margin-top: 16px;
+  animation: fadeInSuccess 0.8s;
+  display: none;
+}
+@keyframes fadeInSuccess {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+.success-card h2 {
+  color: #2c8722;
+  margin: 0 0 9px 0;
+}
+.success-card p {
+  color: #4e633c;
+  margin: 0;
+  font-size: 1.08em;
+}
+#reasonbox {
+  margin-top: 6px;
+}
+@media (max-width: 600px) {
+  .registration-card {
+    padding: 20px 7vw;
+    max-width: 96vw;
+  }
+}
+.error-message {
+  color: #d32f2f;
+  font-size: 1em;
+  margin: 4px 0 7px 2px;
+  min-height: 18px;
+  transition: all .2s;
+}
